@@ -1,7 +1,3 @@
-Founder at JeeviSoft & Jeevi Academy | Mentor | AI Evangelist | Product Designer
-
-**Bio**
-
 I’m a founder, mentor, AI evangelist, and product designer. Through JeeviSoft and Jeevi Academy, I build technology products and help people develop practical skills for careers in tech. My work spans product design, applied AI, cloud, and DevOps.
 
 **What I’m building**
