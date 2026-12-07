@@ -3,7 +3,7 @@ I’m a founder, mentor, AI evangelist, and product designer. Through JeeviSoft 
 **What I’m building**
 
 - **Jeevi Academy** offers hands-on training in AI, cloud, DevOps, and other technology fields. [www.jeeviacademy.com](https://www.jeeviacademy.com)
-- **PRBadger** helps developers review code and identify security issues. [www.prbadger.com](https://www.prbadger.in)
+- **PRBadger** helps developers review code and identify security issues. [www.prbadger.in](https://www.prbadger.in)
 - **SkillBadger** helps learners explore career paths and identify the skills they need to develop. [www.skillbadger.in](https://www.skillbadger.in)
 
 I mentor aspiring designers, developers, career switchers, and early-stage founders. Bring a portfolio case study, a first product idea, or a career decision you’re working through. We can explore where AI fits into your workflow, scope an MVP, or map out what to learn next.
